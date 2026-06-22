@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio — Hayley Branchflower</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#">Hayley Branchflower</a>
+        <nav class="nav">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1>Hi — I'm Hayley.</h1>
+          <p class="lead">I'm an upcoming BYU-Idaho Software Engineering graduate with strengths in Psychology and Data Science, building data-informed systems and reliable backend solutions.</p>
+          <p><a class="btn" href="#projects">See my work</a></p>
+        </div>
+      </section>
+
+      <section id="about" class="container about">
+        <h2>About Me</h2>
+        <p>Puzzles shaped how I approach problems, and that curiosity now drives me to build data-informed systems and dependable engineering tools. I combine Software Engineering fundamentals with human-centered thinking from Psychology and Data Science to create solutions that help teams make better decisions and work more efficiently.</p>
+        <ul class="skills">
+          <li>HTML &amp; CSS</li>
+          <li>JavaScript (ES6+)</li>
+          <li>React</li>
+          <li>Python</li>
+          <li>SQL</li>
+          <li>AWS</li>
+          <li>C++</li>
+          <li>C#</li>
+          <li>R</li>
+        </ul>
+      </section>
+
+      <section id="projects" class="container projects">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>castlistr</h3>
+            <p>Provides theatre fans with a streamlined process of sharing dream casts with likeminded people. Built with React and Supabase. Official launch via AWS coming soon.</p>
+            <p class="project-links"><!-- <a href="#">Live</a> · ---> <a href="https://github.com/haybr1221/castlistr">Source</a></p>
+          </article>
+
+          <article class="project-card">
+            <h3>Spotify Data Analysis</h3>
+            <p>Provides users with an interactive analysis based on Spotify API data. Built with Python and the pandas library.</p>
+            <p class="project-links"><a href="https://github.com/haybr1221/Data-Analysis">Source</a></p>
+          </article>
+
+          <article class="project-card">
+            <h3>Legally Blonde Database</h3>
+            <p>Small scalable database centered around the Legally Blonde franchise built with Python and SQLite. Catalogues and displays data key for user-friendly interaction.</p>
+            <p class="project-links"><a href="https://github.com/haybr1221/Legally-Blonde-Database">Source</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="container contact">
+        <h2>Contact</h2>
+        <p>If you'd like to work together, send a message using the form below or email me at <a href="mailto:hbranchflower@gmail.com">hbranchflower@gmail.com</a>.</p>
+<!-- 
+        <form id="contact-form" class="contact-form">
+          <label>
+            Name
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn">Send</button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form> -->
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span>Hayley Branchflower— <a href="https://github.com/haybr1221">GitHub</a> · <a href="https://www.linkedin.com/in/hbranchflower/">LinkedIn</a></p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
